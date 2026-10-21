@@ -874,11 +874,11 @@ Initial routes:
 
 ### 89. Deploy the Application
 
-- [ ] Select a hosting service.
+- [x] Select a hosting service.
 - [ ] Deploy the production build.
-- [ ] Verify every route.
-- [ ] Verify local-storage persistence.
-- [ ] Verify responsive behavior.
+- [x] Verify every route.
+- [x] Verify local-storage persistence.
+- [x] Verify responsive behavior.
 - [ ] Verify that no development errors appear in the console.
 
 ---
